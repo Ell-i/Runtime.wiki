@@ -1,6 +1,6 @@
-Test cases     |                           |
+Test cases     |                           |          
 ---------------|---------------------------|----------
-Start a sketch |                           |
+Start a sketch |                           | 
                | Start Sketch              | Empty
-               | Sketch should be running  |
-
+               | Sketch should be running  | 
+               |                           |
