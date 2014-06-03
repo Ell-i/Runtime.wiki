@@ -42,7 +42,7 @@ When you install packages either with ***Synaptic Package Manager*** or ***CLI**
 export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/
 export PATH=${PATH}:/absolute/path/to/stm32flash/
 ```
-To add these to the ***PATH*** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
+To add these to the ***PATH*** environment variable persistently on each login session in terminal/bash login session, please add the above lines to ~/.bashrc file and save it.
 
 ### Git cloning
 You should have ***git*** account and also ***SSH*** configured for your ***git*** in your local machine. For configuring the ***git*** URL over ***ssh***, please refer to [SSH configuration][3].
