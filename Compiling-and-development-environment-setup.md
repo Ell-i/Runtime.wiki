@@ -4,6 +4,7 @@ The desktop and embedded software development setup environment for **Linux (32 
 
 * Pre-requisites and software dependencies
 * Path setup
+* Git cloning
 * Desktop software compiling and development 
 * Embedded software compiling and development 
 
@@ -39,10 +40,16 @@ When you install packages either with **Synaptic Package Manager** or **CLI**, t
 
 To add these to the **PATH** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
 
+### Git cloning
+you should have git account and also ***SSH*** configured for your git in your local machine. For configuring the git URL over ***ssh***, please refer to [SSH configuration][3].
+
+
 ### Desktop software compiling and development
+
 
 ### Embedded software compiling and development
 
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
+[3]: https://help.github.com/articles/generating-ssh-keys
