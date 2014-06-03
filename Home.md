@@ -23,7 +23,7 @@ Compiling the **emulator** binaries with the **i386-gcc** native compiler may ne
 - libmpfr-dev
 - libmpc-dev 
 
-These can be installed either using GUI **Synaptic Package Manager** or CLI **apt-get install** under **Linux**. The **apt-get install** can be used in terminal/bash login session as: **sudo apt-get install package-name**
+These can be installed either using GUI **Synaptic Package Manager** or **Command Line Interface (CLI)**. The **CLI** uses **apt-get install** under **Linux**. The **apt-get install** can be used in terminal/bash login session as: **sudo apt-get install package-name**
 
 Compiling the **board-native** binaries with the **arm-gcc** cross compiler may need the following packages:
 
@@ -32,9 +32,8 @@ Compiling the **board-native** binaries with the **arm-gcc** cross compiler may 
 
 The already compiled and binaries for these can be downloaded from [gcc-arm-4.8.x][1] and [stm32flash][2].
 
-
 ### Path setup
-
+When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the $PATH environment variable by default. However, for manual installations or manually downloaded packages, the path should be added to the $PATH environment variable explicitly.
 
 ### Desktop software compiling and development
 
