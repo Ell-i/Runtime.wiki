@@ -54,7 +54,24 @@ cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
 ### Desktop software compiling and development
+To build and compile **emulator**, open the terminal/bash session and go to the **build** folder in **Runtime**
 
+```
+cd Runtime/build
+```
+Then execute:
+
+```
+make sketch.cpp
+make PLATFORM=emulator
+```
+To build test cases, go to **tests** folder
+
+```
+cd Runtime/tests
+make PLATFORM=emulator
+```
+Now, the **emulator** is built and the **libemulator.so** dynamic shared library can be used in [Robot Framework Test Scripts][4]. The binaries shared library can be found in **Runtime/build** folder.
 
 ### Embedded software compiling and development
 
@@ -62,3 +79,4 @@ git clone git@github.com:Ell-i/Runtime.git
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
 [3]: https://help.github.com/articles/generating-ssh-keys
+[4]: https://github.com/Ell-i/ELL-i-PyBot-Tests/tree/master/test-scripts
