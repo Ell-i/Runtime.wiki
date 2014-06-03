@@ -36,7 +36,7 @@ Compiling the **board-native** binaries with the **arm-gcc** cross compiler may 
 The already compiled and binaries for these can be downloaded from [gcc-arm-4.8.x][1] and [stm32flash][2].
 
 ### Path setup
-When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the **PATH** environment variable by default. However, for manual installations or manually downloaded packages, the path should be added to the **PATH** environment variable explicitly using **export PATH=** as follows:
+When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the **PATH** environment variable by default. However, for manual installations or already built and downloaded packages, the path should be added to the **PATH** environment variable explicitly using **export PATH=** as follows:
 
 ```
 export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/
