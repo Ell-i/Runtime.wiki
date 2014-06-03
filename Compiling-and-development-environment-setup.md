@@ -81,7 +81,8 @@ make PLATFORM=emulator
 ```
 Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module. The binaries and shared library can be found in ***Runtime/build*** folder.
 
-##### Note 03-06-2014 Tuesday
+***Note 03-06-2014 Tuesday***
+
 The changes to the ***Runtime/make/app.mk*** and ***Runtime/make/emulator.mk*** files for compiling and building shared dynamic library for ***Emulator*** have not been committed to the Runtime main branch. It will be soon committed and pushed in near future. 
 
 ### Embedded software compiling and development
