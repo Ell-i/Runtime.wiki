@@ -83,7 +83,7 @@ Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared lib
 
 ***Note 03-06-2014 Tuesday***
 
-The changes to the ***Runtime/make/app.mk*** and ***Runtime/make/emulator.mk*** files for compiling and building shared dynamic library for ***Emulator*** have not been committed to the Runtime main branch. It will be soon committed and pushed in near future. 
+The changes to the ***Runtime/stm32/make/app.mk*** and ***Runtime/stm32/make/emulator.mk*** files for compiling and building shared dynamic library for ***Emulator*** have not been committed to the Runtime main branch. It will be soon committed and pushed in near future. 
 
 ### Embedded software compiling and development
 To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
