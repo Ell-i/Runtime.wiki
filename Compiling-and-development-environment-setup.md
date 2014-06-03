@@ -86,5 +86,7 @@ Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared lib
 [2]: https://github.com/Ell-i/stm32flash
 [3]: https://help.github.com/articles/generating-ssh-keys
 [4]: https://github.com/Ell-i/ELL-i-PyBot-Tests/tree/master/test-scripts
-[]:
-[]:
+[5]: http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
+[6]: https://help.github.com/articles/using-pull-requests
+[7]: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
+[8]: http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
