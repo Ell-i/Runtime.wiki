@@ -99,6 +99,12 @@ stm32flash -w sketch.hex -v -g 0 /dev/ttyUSB0
 ```
 This will upload the ***.hex*** file to the ***native-board***.
 
+
+
+
+
+
+
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
 [3]: https://help.github.com/articles/generating-ssh-keys
