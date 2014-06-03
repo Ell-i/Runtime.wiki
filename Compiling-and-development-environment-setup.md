@@ -25,6 +25,9 @@ Compiling the **emulator** binaries with the **i386-gcc** native compiler may ne
 
 These can be installed either using GUI **Synaptic Package Manager** or **Command Line Interface (CLI)**. The **CLI** uses **apt-get install** under **Linux**. The **apt-get install** can be used in terminal/bash login session as: **sudo apt-get install package-name**
 
+```
+sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib g++-multilib g++-4.8-multilib ia32-libs ia32-libs-multiarch libc6-dev libgmp-dev libmpfr-dev libmpc-dev 
+```
 Compiling the **board-native** binaries with the **arm-gcc** cross compiler may need the following packages:
 
 - gcc-arm-4.8.x
@@ -35,15 +38,21 @@ The already compiled and binaries for these can be downloaded from [gcc-arm-4.8.
 ### Path setup
 When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the **PATH** environment variable by default. However, for manual installations or manually downloaded packages, the path should be added to the **PATH** environment variable explicitly using **export PATH=** as follows:
 
-- **export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/**
-- **export PATH=${PATH}:/absolute/path/to/stm32flash/**
-
+```
+export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/
+export PATH=${PATH}:/absolute/path/to/stm32flash/
+```
 To add these to the **PATH** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
 
 ### Git cloning
-you should have git account and also ***SSH*** configured for your git in your local machine. For configuring the git URL over ***ssh***, please refer to [SSH configuration][3].
+You should have **git** account and also **SSH** configured for your **git** in your local machine. For configuring the **git** URL over **ssh**, please refer to [SSH configuration][3].
 
-
+```
+cd ~
+mkdir Ell-i
+cd Ell-i
+git clone git@github.com:Ell-i/Runtime.git
+```
 ### Desktop software compiling and development
 
 
