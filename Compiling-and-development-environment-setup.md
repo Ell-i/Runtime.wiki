@@ -1,6 +1,6 @@
-It is often very confusing with multiple compilers when working with embedded systems. Hence, it would be very good to write few words on the compilation environment, creating very clear instructions how to compile the **board-native** binaries with **arm-gcc** cross compiler and how to compile the **emulator**  with **i386-gcc** native compiler.
+It is often very confusing with multiple compilers when working with embedded systems. Hence, it would be very good to write few words on the compilation environment, creating very clear instructions how to compile the ***board-native*** binaries with ***arm-gcc*** cross compiler and how to compile the ***emulator***  with ***i386-gcc*** native compiler.
 
-The desktop and embedded software development setup environment for **Linux (32 & 64 bit)** is discussed in the sections below.
+The desktop and embedded software development setup environment for ***Linux (32 & 64 bit)*** is discussed in the sections below.
 
 * Pre-requisites and software dependencies
 * Path setup
@@ -9,7 +9,7 @@ The desktop and embedded software development setup environment for **Linux (32 
 * Embedded software compiling and development 
 
 ### Pre-requisites and software dependencies
-Compiling the **emulator** binaries with the **i386-gcc** native compiler may need the following packages:
+Compiling the ***emulator*** binaries with the ***i386-gcc*** native compiler may need the following packages:
 
 - build-essential
 - gcc-multilib
@@ -23,12 +23,12 @@ Compiling the **emulator** binaries with the **i386-gcc** native compiler may ne
 - libmpfr-dev
 - libmpc-dev 
 
-These can be installed either using GUI **Synaptic Package Manager** or **Command Line Interface (CLI)**. The **CLI** uses **apt-get install** under **Linux**. The **apt-get install** can be used in terminal/bash login session as: **sudo apt-get install package-name**
+These can be installed either using GUI ***Synaptic Package Manager*** or ***Command Line Interface (CLI)***. The ***CLI*** uses ***apt-get install*** under ***Linux***. The ***apt-get install*** can be used in terminal/bash login session as: ***sudo apt-get install package-name***.
 
 ```
 sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib g++-multilib g++-4.8-multilib ia32-libs ia32-libs-multiarch libc6-dev libgmp-dev libmpfr-dev libmpc-dev 
 ```
-Compiling the **board-native** binaries with the **arm-gcc** cross compiler may need the following packages:
+Compiling the ***board-native*** binaries with the ***arm-gcc*** cross compiler may need the following packages:
 
 - gcc-arm-4.8.x
 - stm32flash
@@ -36,16 +36,16 @@ Compiling the **board-native** binaries with the **arm-gcc** cross compiler may 
 The already compiled and binaries for these can be downloaded from [gcc-arm-4.8.x][1] and [stm32flash][2].
 
 ### Path setup
-When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the **PATH** environment variable by default. However, for manual installations or already built and downloaded packages, the path should be added to the **PATH** environment variable explicitly using **export PATH=** as follows:
+When you install packages either with ***Synaptic Package Manager*** or ***CLI***, the path is added to the ***PATH*** environment variable by default. However, for manual installations or already built and downloaded packages, the path should be added to the **PATH** environment variable explicitly using ***export PATH=*** as follows:
 
 ```
 export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/
 export PATH=${PATH}:/absolute/path/to/stm32flash/
 ```
-To add these to the **PATH** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
+To add these to the ***PATH*** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
 
 ### Git cloning
-You should have **git** account and also **SSH** configured for your **git** in your local machine. For configuring the **git** URL over **ssh**, please refer to [SSH configuration][3].
+You should have ***git*** account and also ***SSH*** configured for your ***git*** in your local machine. For configuring the ***git*** URL over ***ssh***, please refer to [SSH configuration][3].
 
 ```
 cd ~
@@ -54,7 +54,7 @@ cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
 ### Desktop software compiling and development
-To build and compile **emulator**, open the terminal/bash session and go to the **build** folder in **Runtime**
+To build and compile ***emulator***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
 
 ```
 cd Runtime/build
@@ -65,13 +65,13 @@ Then execute:
 make sketch.cpp
 make PLATFORM=emulator
 ```
-To build test cases, go to **tests** folder
+To build test cases, go to ***tests*** folder
 
 ```
 cd Runtime/tests
 make PLATFORM=emulator
 ```
-Now, the **emulator** is built and the **libemulator.so** dynamic shared library can be used in [Robot Framework Test Scripts][4]. The binaries shared library can be found in **Runtime/build** folder.
+Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4]. The binaries shared library can be found in ***Runtime/build*** folder.
 
 ### Embedded software compiling and development
 
