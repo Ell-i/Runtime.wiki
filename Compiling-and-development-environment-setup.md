@@ -1,0 +1,48 @@
+It is often very confusing with multiple compilers when working with embedded systems. Hence, it would be very good to write few words on the compilation environment, creating very clear instructions how to compile the **board-native** binaries with **arm-gcc** cross compiler and how to compile the **emulator**  with **i386-gcc** native compiler.
+
+The desktop and embedded software development setup environment for **Linux (32 & 64 bit)** is discussed in the sections below.
+
+* Pre-requisites and software dependencies
+* Path setup
+* Desktop software compiling and development 
+* Embedded software compiling and development 
+
+### Pre-requisites and software dependencies
+Compiling the **emulator** binaries with the **i386-gcc** native compiler may need the following packages:
+
+- build-essential
+- gcc-multilib
+- gcc-4.8-multilib
+- g++-multilib
+- g++-4.8-multilib
+- ia32-libs 
+- ia32-libs-multiarch
+- libc6-dev
+- libgmp-dev
+- libmpfr-dev
+- libmpc-dev 
+
+These can be installed either using GUI **Synaptic Package Manager** or **Command Line Interface (CLI)**. The **CLI** uses **apt-get install** under **Linux**. The **apt-get install** can be used in terminal/bash login session as: **sudo apt-get install package-name**
+
+Compiling the **board-native** binaries with the **arm-gcc** cross compiler may need the following packages:
+
+- gcc-arm-4.8.x
+- stm32flash
+
+The already compiled and binaries for these can be downloaded from [gcc-arm-4.8.x][1] and [stm32flash][2].
+
+### Path setup
+When you install packages either with **Synaptic Package Manager** or **CLI**, the path is added to the **PATH** environment variable by default. However, for manual installations or manually downloaded packages, the path should be added to the **PATH** environment variable explicitly using **export PATH=** as follows:
+
+- **export PATH=${PATH}:/absolute/path/to/gcc-arm-4.8.x/bin/**
+- **export PATH=${PATH}:/absolute/path/to/stm32flash/**
+
+To add these to the **PATH** environment variable persistently on each login session in terminal/bash, please add the above lines to ~/.bashrc file and save it.
+
+### Desktop software compiling and development
+
+### Embedded software compiling and development
+
+
+[1]: https://launchpad.net/gcc-arm-embedded/+download
+[2]: https://github.com/Ell-i/stm32flash
