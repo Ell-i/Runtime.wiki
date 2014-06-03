@@ -81,6 +81,9 @@ make PLATFORM=emulator
 ```
 Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module. The binaries and shared library can be found in ***Runtime/build*** folder.
 
+##### Note 03-06-2014 Tuesday
+The changes to the ***Runtime/make/app.mk*** and ***Runtime/make/emulator.mk*** files for compiling and building shared dynamic library for ***Emulator*** have not been committed to the Runtime main branch. It will be soon committed and pushed in near future. 
+
 ### Embedded software compiling and development
 To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
@@ -100,12 +103,6 @@ sudo chmod 666 /dev/ttyUSB0
 stm32flash -w sketch.hex -v -g 0 /dev/ttyUSB0
 ```
 This will upload the ***.hex*** file to the ***native-board***.
-
-
-
-
-
-
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
