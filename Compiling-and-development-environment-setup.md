@@ -54,10 +54,10 @@ cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
 **Useful links**
-[Git best practices][5]
-[Using pull requests][6]
-[First time git setup][7]
-[Push.default matching or simple][8]
+- Rebasing -> [Git best practices][5]
+- Pull requests -> [Using pull requests][6]
+- Git configuration -> [First time git setup][7]
+- Git push configuration -> [Push.default matching or simple][8]
 
 ### Desktop software compiling and development
 To build and compile ***emulator***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
