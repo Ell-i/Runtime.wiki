@@ -80,7 +80,7 @@ make PLATFORM=emulator
 Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4]. The binaries shared library can be found in ***Runtime/build*** folder.
 
 ### Embedded software compiling and development
-To build and compile ***sketch.cpp*** which may contain code for ***stm32f0xx native-board*** i.e. header files stm32f0xx.h, arduino header files for arduino API and C code for accessing the peripherals and registers, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
+To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
 
 ```
 cd Runtime/build
@@ -91,6 +91,13 @@ Then execute:
 make sketch.cpp
 make PLATFORM=arduino
 ```
+This will create sketch.hex file in the ***Runtime/build/*** folder. The ***.hex*** file can be uploaded to the ***native-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***native-board***, please connect the device to Linux machine via ***USB*** and open the CLI terminal/bash login session. Then execute:
+
+```
+sudo chmod 666 /dev/ttyUSB0
+stm32flash -w sketch.hex -v -g 0 /dev/ttyUSB0
+```
+This will upload the ***.hex*** file to the ***native-board***.
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
