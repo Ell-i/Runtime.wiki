@@ -53,6 +53,12 @@ mkdir Ell-i
 cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
+**Useful links**
+[Git best practices][5]
+[Using pull requests][6]
+[First time git setup][7]
+[Push.default matching or simple][8]
+
 ### Desktop software compiling and development
 To build and compile ***emulator***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
 
@@ -80,3 +86,5 @@ Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared lib
 [2]: https://github.com/Ell-i/stm32flash
 [3]: https://help.github.com/articles/generating-ssh-keys
 [4]: https://github.com/Ell-i/ELL-i-PyBot-Tests/tree/master/test-scripts
+[]:
+[]:
