@@ -60,7 +60,7 @@ git clone git@github.com:Ell-i/Runtime.git
 - Git push configuration -> [Push.default matching or simple][8]
 
 ### Desktop software compiling and development
-To build and compile ***emulator***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
+To build and compile ***emulator***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
 ```
 cd Runtime/build
@@ -77,10 +77,10 @@ To build test cases, go to ***tests*** folder
 cd Runtime/tests
 make PLATFORM=emulator
 ```
-Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module. The binaries shared library can be found in ***Runtime/build*** folder.
+Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module. The binaries and shared library can be found in ***Runtime/build*** folder.
 
 ### Embedded software compiling and development
-To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
+To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
 ```
 cd Runtime/build
@@ -91,7 +91,7 @@ Then execute:
 make sketch.cpp
 make PLATFORM=arduino
 ```
-This will create sketch.hex file in the ***Runtime/build/*** folder. The ***.hex*** file can be uploaded to the ***native-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***native-board***, please connect the device to Linux machine via ***USB*** and open the CLI terminal/bash login session. Then execute:
+This will create sketch.hex file in the ***Runtime/build/*** folder. The ***.hex*** file can be uploaded to the ***native-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***native-board***, please connect the device to Linux machine via ***USB*** and open the terminal/bash login session. Then execute:
 
 ```
 sudo chmod 666 /dev/ttyUSB0
