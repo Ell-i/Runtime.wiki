@@ -80,7 +80,17 @@ make PLATFORM=emulator
 Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4]. The binaries shared library can be found in ***Runtime/build*** folder.
 
 ### Embedded software compiling and development
+To build and compile ***sketch.cpp*** which may contain code for ***stm32f0xx native-board*** i.e. header files stm32f0xx.h, arduino header files for arduino API and C code for accessing the peripherals and registers, open the terminal/bash session and go to the ***build*** folder in ***Runtime***
 
+```
+cd Runtime/build
+```
+Then execute:
+
+```
+make sketch.cpp
+make PLATFORM=arduino
+```
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
