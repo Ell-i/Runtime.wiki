@@ -28,7 +28,7 @@ export PATH=${PATH}:/absolute/path/to/stm32flash/
 To add these to the ***PATH*** environment variable persistently on each login session in terminal/bash login session, please add the above lines to ~/.bashrc file and save it.
 
 ### Git cloning
-For more information on git please refer to [Git Tutorial][]. This section describes cloning the above repository structure into your local machine:
+For more information on git please refer to [Git Tutorial][10]. This section describes cloning the above repository structure into your local machine:
 
 ```
 cd ~
