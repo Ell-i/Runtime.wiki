@@ -28,7 +28,7 @@ export PATH=${PATH}:/absolute/path/to/stm32flash/
 To add these to the ***PATH*** environment variable persistently on each login session in terminal/bash login session, please add the above lines to ~/.bashrc file and save it.
 
 ### Git cloning
-You should have ***git*** account and also ***SSH*** configured for your ***git*** in your local machine. For configuring the ***git*** URL over ***ssh***, please refer to [SSH configuration][3].
+For more information on git please refer to [Git Tutorial][]. This section describes cloning the above repository structure into your local machine:
 
 ```
 cd ~
@@ -36,12 +36,6 @@ mkdir Ell-i
 cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
-**Useful links**
-- Rebasing -> [Git best practices][5]
-- Pull requests -> [Using pull requests][6]
-- Git configuration -> [First time git setup][7]
-- Git push configuration -> [Push.default matching or simple][8]
-
 ### Desktop software compiling and development
 To build and compile ***emulator***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
@@ -88,10 +82,6 @@ This will upload the ***.hex*** file to the ***native-board***.
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
-[3]: https://help.github.com/articles/generating-ssh-keys
 [4]: https://github.com/Ell-i/ELL-i-PyBot-Tests/tree/master/test-scripts
-[5]: http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
-[6]: https://help.github.com/articles/using-pull-requests
-[7]: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
-[8]: http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
 [9]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
+[10]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
