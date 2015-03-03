@@ -36,7 +36,16 @@ mkdir Ell-i
 cd Ell-i
 git clone git@github.com:Ell-i/Runtime.git
 ```
-### Desktop software compiling and development
+
+### Target boards
+Currently, Ell-i runtime has support for the following hardware boards:
+
+- ellduino
+- stm32f4discovery
+- stm32f334nucleo
+
+### Desktop software compiling and Emulator
+
 To build and compile ***emulator***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
 ```
@@ -46,22 +55,22 @@ Then execute:
 
 ```
 make sketch.cpp
-make PLATFORM=emulator
+make PLATFORM=emulator VARIANT=<board-name>
 ```
+where <board-name> is one of the above mentioned supported boards.
+
 To build test cases, go to ***tests*** folder
 
 ```
 cd Runtime/stm32/tests
-make PLATFORM=emulator
+make PLATFORM=emulator VARIANT=<board-name>
 ```
-Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module. The binaries and shared library can be found in ***Runtime/build*** folder.
+where <board-name> is one of the above mentioned supported boards.
 
-***Note 03-06-2014 Tuesday***
+Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module.
 
-The changes to the ***Runtime/stm32/make/app.mk*** and ***Runtime/stm32/make/emulator.mk*** files for compiling and building shared dynamic library for ***Emulator*** have not been committed to the Runtime main branch. It will be soon committed and pushed in near future. 
-
-### Embedded software compiling and development
-To build and compile ***sketch.cpp*** which may contain code for ***native-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
+### Embedded software compiling and Hardware Board
+To build and compile ***sketch.cpp*** which may contain code for ***supported-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
 
 ```
 cd Runtime/stm32/build
@@ -70,15 +79,17 @@ Then execute:
 
 ```
 make sketch.cpp
-make PLATFORM=arduino
+make PLATFORM=hardware VARIANT=<board-name>
 ```
-This will create sketch.hex file in the ***Runtime/build/*** folder. The ***.hex*** file can be uploaded to the ***native-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***native-board***, please connect the device to Linux machine via ***USB*** and open the terminal/bash login session. Then execute:
+where <board-name> is one of the above mentioned supported boards.
+
+This will create binaries for the board in the ***Runtime/build/hardware/*** folder. The ***.hex*** file can be uploaded to the ***supported-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***supported-board***, please connect the ***supported-board*** to Linux machine via ***USB*** and open the terminal/bash login session. Then execute:
 
 ```
 sudo chmod 666 /dev/ttyUSB0
-stm32flash -w sketch.hex -v -g 0 /dev/ttyUSB0
+stm32flash -w <path-to-binaries-folder>/sketch.hex -v -g 0 /dev/ttyUSB0
 ```
-This will upload the ***.hex*** file to the ***native-board***.
+This will upload the ***.hex*** file to the ***supported-board***.
 
 [1]: https://launchpad.net/gcc-arm-embedded/+download
 [2]: https://github.com/Ell-i/stm32flash
