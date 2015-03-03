@@ -57,7 +57,7 @@ Then execute:
 make sketch.cpp
 make PLATFORM=emulator VARIANT=<board-name>
 ```
-where <board-name> is one of the above mentioned supported boards.
+where board-name is one of the above mentioned supported boards.
 
 To build test cases, go to ***tests*** folder
 
@@ -65,7 +65,7 @@ To build test cases, go to ***tests*** folder
 cd Runtime/stm32/tests
 make PLATFORM=emulator VARIANT=<board-name>
 ```
-where <board-name> is one of the above mentioned supported boards.
+where board-name is one of the above mentioned supported boards.
 
 Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module.
 
@@ -81,7 +81,7 @@ Then execute:
 make sketch.cpp
 make PLATFORM=hardware VARIANT=<board-name>
 ```
-where <board-name> is one of the above mentioned supported boards.
+where board-name is one of the above mentioned supported boards.
 
 This will create binaries for the board in the ***Runtime/build/hardware/*** folder. The ***.hex*** file can be uploaded to the ***supported-board*** using the ***stm32flash*** software. For uploading the ***.hex*** file to the ***supported-board***, please connect the ***supported-board*** to Linux machine via ***USB*** and open the terminal/bash login session. Then execute:
 
