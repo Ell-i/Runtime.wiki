@@ -59,10 +59,10 @@ make PLATFORM=emulator VARIANT=<board-name>
 ```
 where board-name is one of the above mentioned supported boards.
 
-To build test cases, go to ***tests*** folder
+To build test cases, go to folder:
 
 ```
-cd Runtime/stm32/tests
+cd Runtime/stm32/tests/robot_library/
 make PLATFORM=emulator VARIANT=<board-name>
 ```
 where board-name is one of the above mentioned supported boards.
