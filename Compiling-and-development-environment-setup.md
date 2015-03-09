@@ -67,7 +67,7 @@ make PLATFORM=emulator VARIANT=<board-name>
 ```
 where board-name is one of the above mentioned supported boards.
 
-Now, the ***emulator*** is built and the ***libemulator.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module.
+Now, the ***emulator*** is built and the ***librobot_library.so*** dynamic shared library can be used in [Robot Framework Test Scripts][4] using 32-bit ***Python*** *ctypes* module.
 
 ### Embedded software compiling and Hardware Board
 To build and compile ***sketch.cpp*** which may contain code for ***supported-board*** i.e. header file stm32f0xx.h for ***stm32f0xx*** , arduino header files for ***Arduino*** API and C code for accessing the ***peripherals*** and ***registers***, open the terminal/bash login session and go to the ***build*** folder in ***Runtime***
